@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">collegevalidation</string>
+    <string name="college_login_validation">College Login Validation</string>
+    <string name="college_email_id">College Email ID</string>
+    <string name="example_yourcollege_edu">example@yourcollege.edu</string>
+    <string name="password">Password</string>
+    <string name="enter_strong_password">Enter strong password</string>
+    <string name="validate">VALIDATE</string>
+</resources>
